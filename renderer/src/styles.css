@@ -1,0 +1,68 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', 'Fira Sans', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Global scrollbar styling */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(120, 170, 230, 0.8) rgba(225, 238, 255, 0.8);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(225, 238, 255, 0.8);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8cc7ff, #4f8dff);
+  border-radius: 999px;
+  border: 2px solid rgba(225, 238, 255, 0.8);
+}
+
+*::-webkit-scrollbar-corner {
+  background: rgba(225, 238, 255, 0.8);
+}
+
+/* Prettier scrollbars for diff/preview blocks */
+.pretty-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 197, 255, 0.8) rgba(13, 37, 78, 0.6);
+}
+
+.pretty-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.pretty-scroll::-webkit-scrollbar-track {
+  background: rgba(13, 37, 78, 0.6);
+  border-radius: 999px;
+}
+
+.pretty-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7cc2ff, #3a7dff);
+  border-radius: 999px;
+  border: 2px solid rgba(13, 37, 78, 0.6);
+}
+
+.pretty-scroll::-webkit-scrollbar-corner {
+  background: rgba(13, 37, 78, 0.6);
+}
